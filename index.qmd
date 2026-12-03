@@ -47,11 +47,11 @@ Research fellow, [Institute for the Rule of Law](https://enforce.spb.ru/en/), Eu
 
 :::
 
-I am a sociologist working in empirical legal studies, criminology and computational social science. I have done fieldwork in CCTV monitoring rooms and emergency call centres, as well as in rural Armenia and Russian single-industry towns. I led the second wave of the Russian Crime Victimization Survey. My computational projects have included mapping CCTV placement in European cities and tracing patterns of repeat victimization in Almaty.
+I am a sociologist working in the sociology of law, criminology and computational social science. My research has drawn on fieldwork in policing and surveillance, surveys of crime victims, and computational analysis of social and administrative data.
 
-In my academic work, I study how institutions classify people, places and incidents, and how people experience and report crime. In Kazakhstan, I have worked with government agencies on crime prevention and on how citizens interact with the state, including how agencies handle complaints and how easily people can read legislation.
+In my academic work, I study how institutions classify people and events, how people make sense of what happens to them, and how surveys capture experiences of victimization. In my policy work in Kazakhstan, I have worked with government agencies on crime prevention and on how citizens raise concerns with public authorities and how those authorities respond.
 
-My current work is in the tradition of cognitive studies of culture. Empirical research on legal legitimacy assumes a shared referent: that "the law", "the rule", "the right" mean roughly the same thing to everyone asked whether they are legitimate. I am testing the alternative — that these terms are organised into distinct cultural schemas (semantic networks), unevenly distributed across a population, and that which schema a person holds bears on what they do: report to the police, file a complaint, comply, stay silent.
+My current work is in the tradition of cognitive studies of culture. Empirical research on legal legitimacy assumes a shared referent: that “the law”, “the rule”, “the right” mean roughly the same thing to everyone asked whether they are legitimate. I am testing the alternative — that these terms are organised into distinct cultural schemas (semantic networks), unevenly distributed across a population, and that which schema a person holds bears on what they do: report to the police, file a complaint, comply, stay silent.
 
 **Selected works:** [Near-repeat victimization across urban morphologies](https://doi.org/10.1016/j.jcrimjus.2025.102551) (*Journal of Criminal Justice*, 2026); [Patterns of CCTV placement in four European capitals](https://doi.org/10.1007/s42001-024-00323-1) (*Journal of Computational Social Science*, 2024); [Russian Crime Victimization Survey, 2018–2024](https://doi.org/10.1038/s41597-026-08598-x) (*Scientific Data*, 2026).
 
