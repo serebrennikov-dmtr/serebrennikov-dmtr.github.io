@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -42,14 +42,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-4a93137e1f464f6b571849bbdd2e7ac0.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-1562915e16a7bb36b6a85835f6e478fd.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c5e33d8d78346f6e73b68905624b0738.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-545e9e9d742f82e11e23b5bd095d0e39.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -87,9 +88,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-authors','listing-year','listing-venue','listing-publisher','listing-thumbnail','listing-thumbnailAlt','listing-links','listing-detail',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-authors','listing-year','listing-venue','listing-thumbnail','listing-thumbnailAlt','listing-links','listing-detail','listing-publisher',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-authors","listing-year","listing-venue","listing-publisher","listing-thumbnail","listing-thumbnailAlt","listing-links","listing-detail"],
+      searchColumns: ["listing-title","listing-authors","listing-year","listing-venue","listing-thumbnail","listing-thumbnailAlt","listing-links","listing-detail","listing-publisher"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -99,12 +100,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -115,9 +110,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-authors','listing-year','listing-venue','listing-note','listing-thumbnail','listing-thumbnailAlt','listing-detail','listing-links',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-authors','listing-year','listing-venue','listing-detail','listing-note','listing-links','listing-thumbnail','listing-thumbnailAlt',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-authors","listing-year","listing-venue","listing-note","listing-thumbnail","listing-thumbnailAlt","listing-detail","listing-links"],
+      searchColumns: ["listing-title","listing-authors","listing-year","listing-venue","listing-detail","listing-note","listing-links","listing-thumbnail","listing-thumbnailAlt"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -127,40 +122,28 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-preprints .list');
+    const listingTargetEl = window.document.querySelector('#listing-chapters .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-title','listing-authors','listing-year','listing-venue','listing-thumbnail','listing-thumbnailAlt','listing-links','listing-note',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-authors','listing-year','listing-venue','listing-detail','listing-publisher','listing-note','listing-thumbnail','listing-thumbnailAlt','listing-links',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-authors","listing-year","listing-venue","listing-thumbnail","listing-thumbnailAlt","listing-links","listing-note"],
+      searchColumns: ["listing-title","listing-authors","listing-year","listing-venue","listing-detail","listing-publisher","listing-note","listing-thumbnail","listing-thumbnailAlt","listing-links"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-preprints'] = new List('listing-preprints', options);
+    window['quarto-listings']['listing-chapters'] = new List('listing-chapters', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -183,12 +166,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -211,12 +188,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
@@ -281,24 +252,21 @@ window.Quarto = {
 <meta name="twitter:title" content="Publications – Dmitrii Serebrennikov">
 <meta name="twitter:description" content="Empirical legal studies · Sociology of culture · Criminology · Computational social science">
 <meta name="twitter:image" content="https://serebrennikov-dmtr.github.io/assets/favicon/og-image.png">
-<meta name="twitter:image-height" content="630">
-<meta name="twitter:image-width" content="1200">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="floating nav-fixed quarto-light">
+<body class="floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Dmitrii Serebrennikov</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -329,20 +297,21 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
-    <nav id="TOC" role="doc-toc" class="toc-active">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Section">
+    <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Publications</h2>
    
   <ul>
   <li><a href="#peer-reviewed-articles-english" id="toc-peer-reviewed-articles-english" class="nav-link active" data-scroll-target="#peer-reviewed-articles-english">Peer-reviewed articles (English)</a></li>
   <li><a href="#peer-reviewed-articles-russian" id="toc-peer-reviewed-articles-russian" class="nav-link" data-scroll-target="#peer-reviewed-articles-russian">Peer-reviewed articles (Russian)</a></li>
-  <li><a href="#preprints" id="toc-preprints" class="nav-link" data-scroll-target="#preprints">Preprints</a></li>
+  <li><a href="#book-chapters" id="toc-book-chapters" class="nav-link" data-scroll-target="#book-chapters">Book chapters</a></li>
   <li><a href="#selected-policy-reports" id="toc-selected-policy-reports" class="nav-link" data-scroll-target="#selected-policy-reports">Selected policy reports</a></li>
   <li><a href="#datasets" id="toc-datasets" class="nav-link" data-scroll-target="#datasets">Datasets</a></li>
   </ul>
@@ -353,7 +322,7 @@ window.Quarto = {
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -385,16 +354,35 @@ window.Quarto = {
 <div class="pub-entry has-thumb">
 <div class="pub-body">
 <div class="pub-title">
+Russian Crime Victimization Survey: Pooled Cross-Sections and a Longitudinal Panel, 2018–2024
+</div>
+<div class="pub-authors">
+Kuchakov, R., <strong>Serebrennikov, D.</strong>, Bobrikov, D., Knorre, A., Skougarevskiy, D.
+</div>
+<div class="pub-meta">
+<em>Scientific Data</em> · 2026
+</div>
+<div class="pub-links">
+<a href="https://doi.org/10.1038/s41597-026-08598-x"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"></path><path d="M9 9h1M9 13h6M9 17h6"></path></svg>paper</a><a href="https://dx.doi.org/10.2139/ssrn.6418058"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"></path><path d="M9 9h1M9 13h6M9 17h6"></path></svg>preprint</a><button class="pub-cite" type="button" data-apa="Kuchakov, R., Serebrennikov, D., Bobrikov, D., Knorre, A., &amp; Skougarevskiy, D. (2026). Russian Crime Victimization Survey: Pooled Cross-Sections and a Longitudinal Panel, 2018–2024. Scientific Data. https://doi.org/10.1038/s41597-026-08598-x" aria-label="Copy the APA citation for this item"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>cite</button>
+</div>
+</div>
+<div class="pub-thumb">
+<img src="assets/figures/pubs/rcvs-pooled.png" alt="Victimization rates in Russia for 2018, 2021 and 2024, comparing survey estimates against police-recorded data for all victims and for victims with physical or property damage">
+</div>
+</div>
+<div class="pub-entry has-thumb">
+<div class="pub-body">
+<div class="pub-title">
 Surveillance as Governance: Policing Effectiveness and Political Control in the Moscow AI Experiment
 </div>
 <div class="pub-authors">
 <strong>Serebrennikov, D.</strong>, Minaeva, E., Ross, E.
 </div>
 <div class="pub-meta">
-<em>Russian Politics</em> · forthcoming 2026 · Brill
+<em>Russian Politics</em> · 11(4), 1–40 · 2026 · Brill
 </div>
 <div class="pub-links">
-<a href="https://github.com/serebrennikov-dmtr/Surveillance-as-Governance.Paper-Repo"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9l-3 3 3 3"></path><path d="M16 9l3 3-3 3"></path><path d="M13.5 7l-3 10"></path></svg>code</a><button class="pub-cite" type="button" data-apa="Serebrennikov, D., Minaeva, E., &amp; Ross, E. (in press). Surveillance as Governance: Policing Effectiveness and Political Control in the Moscow AI Experiment. Russian Politics. Brill." aria-label="Copy the APA citation for this item"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>cite</button>
+<a href="https://doi.org/10.30965/24518921-12341066"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"></path><path d="M9 9h1M9 13h6M9 17h6"></path></svg>paper</a><a href="https://github.com/serebrennikov-dmtr/Surveillance-as-Governance.Paper-Repo"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9l-3 3 3 3"></path><path d="M16 9l3 3-3 3"></path><path d="M13.5 7l-3 10"></path></svg>code</a><button class="pub-cite" type="button" data-apa="Serebrennikov, D., Minaeva, E., &amp; Ross, E. (2026). Surveillance as Governance: Policing Effectiveness and Political Control in the Moscow AI Experiment. Russian Politics, 11(4), 1–40. Brill. https://doi.org/10.30965/24518921-12341066" aria-label="Copy the APA citation for this item"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>cite</button>
 </div>
 </div>
 <div class="pub-thumb">
@@ -429,10 +417,10 @@ A Tale of Four Cities: Exploring Security Through Environmental Characteristics 
 <strong>Serebrennikov, D.</strong>, Skougarevskiy, D.
 </div>
 <div class="pub-meta">
-<em>Journal of Computational Social Science</em> · 2024
+<em>Journal of Computational Social Science</em> · 7(3), 2735–2766 · 2024
 </div>
 <div class="pub-links">
-<a href="https://doi.org/10.1007/s42001-024-00323-1"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"></path><path d="M9 9h1M9 13h6M9 17h6"></path></svg>paper</a><button class="pub-cite" type="button" data-apa="Serebrennikov, D., &amp; Skougarevskiy, D. (2024). A Tale of Four Cities: Exploring Security Through Environmental Characteristics of CCTV Equipment Placement. Journal of Computational Social Science. https://doi.org/10.1007/s42001-024-00323-1" aria-label="Copy the APA citation for this item"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>cite</button>
+<a href="https://doi.org/10.1007/s42001-024-00323-1"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"></path><path d="M9 9h1M9 13h6M9 17h6"></path></svg>paper</a><button class="pub-cite" type="button" data-apa="Serebrennikov, D., &amp; Skougarevskiy, D. (2024). A Tale of Four Cities: Exploring Security Through Environmental Characteristics of CCTV Equipment Placement. Journal of Computational Social Science, 7(3), 2735–2766. https://doi.org/10.1007/s42001-024-00323-1" aria-label="Copy the APA citation for this item"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>cite</button>
 </div>
 </div>
 <div class="pub-thumb">
@@ -454,15 +442,47 @@ Cognitive Sociology: Revisiting the Role of Cognition in Sociological Explanatio
 <strong>Serebrennikov, D.</strong>, Varshaver, E.
 </div>
 <div class="pub-meta">
-<em>Sociology of Power</em> · forthcoming 2026 · in Russian
+<em>Sociology of Power</em> · 38(3), 11–82 · 2026 · in Russian
 </div>
 <div class="pub-links">
-<button class="pub-cite" type="button" data-apa="Serebrennikov, D., &amp; Varshaver, E. (in press). Cognitive Sociology: Revisiting the Role of Cognition in Sociological Explanation. Sociology of Power." aria-label="Copy the APA citation for this item">
+<button class="pub-cite" type="button" data-apa="Serebrennikov, D., &amp; Varshaver, E. (2026). Cognitive Sociology: Revisiting the Role of Cognition in Sociological Explanation. Sociology of Power, 38(3), 11–82." aria-label="Copy the APA citation for this item">
 <svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
 </svg>
 cite
 </button>
+</div>
+</div>
+</div>
+<div class="pub-entry">
+<div class="pub-body">
+<div class="pub-title">
+Victimization in Russia. Long-Term Crime Trends
+</div>
+<div class="pub-authors">
+<strong>Serebrennikov, D.</strong>, Kuchakov, R., Bobrikov, D., Bondarkov, S., Bocharov, T., Gegelman, A., Dzmitryieva, A., Knorre, A., Kudryavtsev, V., Ledenev, V., Osmanov, T., Skougarevskiy, D., Khodzhaeva, E.
+</div>
+<div class="pub-meta">
+<em>Journal of Economic Sociology</em> · 27(4), 12–54 · 2026 · in Russian
+</div>
+<div class="pub-links">
+<a href="https://doi.org/10.17323/1726-3247-2026-4-12-54"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"></path><path d="M9 9h1M9 13h6M9 17h6"></path></svg>paper</a><button class="pub-cite" type="button" data-apa="Serebrennikov, D., Kuchakov, R., Bobrikov, D., Bondarkov, S., Bocharov, T., Gegelman, A., Dzmitryieva, A., Knorre, A., Kudryavtsev, V., Ledenev, V., Osmanov, T., Skougarevskiy, D., &amp; Khodzhaeva, E. (2026). Victimization in Russia. Long-Term Crime Trends. Journal of Economic Sociology, 27(4), 12–54. https://doi.org/10.17323/1726-3247-2026-4-12-54" aria-label="Copy the APA citation for this item"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>cite</button>
+</div>
+</div>
+</div>
+<div class="pub-entry">
+<div class="pub-body">
+<div class="pub-title">
+Victimization in Russia. Survey Methodology
+</div>
+<div class="pub-authors">
+Kuchakov, R., <strong>Serebrennikov, D.</strong>, Bobrikov, D., Bondarkov, S., Bocharov, T., Gegelman, A., Dzmitryieva, A., Knorre, A., Kudryavtsev, V., Ledenev, V., Osmanov, T., Skougarevskiy, D., Khodzhaeva, E.
+</div>
+<div class="pub-meta">
+<em>Sociology: Methodology, Methods, Mathematical Modeling</em> · 35(3), 110–219 · 2026 · in Russian
+</div>
+<div class="pub-links">
+<a href="https://doi.org/10.19181/4m.2026.35.3.4"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"></path><path d="M9 9h1M9 13h6M9 17h6"></path></svg>paper</a><button class="pub-cite" type="button" data-apa="Kuchakov, R., Serebrennikov, D., Bobrikov, D., Bondarkov, S., Bocharov, T., Gegelman, A., Dzmitryieva, A., Knorre, A., Kudryavtsev, V., Ledenev, V., Osmanov, T., Skougarevskiy, D., &amp; Khodzhaeva, E. (2026). Victimization in Russia. Survey Methodology. Sociology: Methodology, Methods, Mathematical Modeling, 35(3), 110–219. https://doi.org/10.19181/4m.2026.35.3.4" aria-label="Copy the APA citation for this item"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>cite</button>
 </div>
 </div>
 </div>
@@ -531,10 +551,10 @@ Infrastructure as a Camera Obscura of Social Classifications: Urban Video Survei
 <strong>Serebrennikov, D.</strong>
 </div>
 <div class="pub-meta">
-<em>Monitoring of Public Opinion</em> · 3 · 2023 · in Russian
+<em>Monitoring of Public Opinion</em> · 3, 104–129 · 2023 · in Russian
 </div>
 <div class="pub-links">
-<a href="https://doi.org/10.14515/monitoring.2023.3.2325"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"></path><path d="M9 9h1M9 13h6M9 17h6"></path></svg>paper</a><button class="pub-cite" type="button" data-apa="Serebrennikov, D. (2023). Infrastructure as a Camera Obscura of Social Classifications: Urban Video Surveillance Systems in Small Cities. Monitoring of Public Opinion, 3. https://doi.org/10.14515/monitoring.2023.3.2325" aria-label="Copy the APA citation for this item"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>cite</button>
+<a href="https://doi.org/10.14515/monitoring.2023.3.2325"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"></path><path d="M9 9h1M9 13h6M9 17h6"></path></svg>paper</a><button class="pub-cite" type="button" data-apa="Serebrennikov, D. (2023). Infrastructure as a Camera Obscura of Social Classifications: Urban Video Surveillance Systems in Small Cities. Monitoring of Public Opinion, 3, 104–129. https://doi.org/10.14515/monitoring.2023.3.2325" aria-label="Copy the APA citation for this item"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>cite</button>
 </div>
 </div>
 </div>
@@ -632,28 +652,9 @@ Field Experiments and the Rubin Causal Model: A Review of Approaches and Current
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
-<section id="preprints" class="level2">
-<h2 class="anchored" data-anchor-id="preprints">Preprints</h2>
-<div id="listing-preprints" class="quarto-listing quarto-listing-container-custom">
-<div class="pub-entry has-thumb">
-<div class="pub-body">
-<div class="pub-title">
-Russian Crime Victimization Survey: Pooled Cross-Sections and a Longitudinal Panel, 2018–2024
-</div>
-<div class="pub-authors">
-Kuchakov, R., <strong>Serebrennikov, D.</strong>, Bobrikov, D., Knorre, A., Skougarevskiy, D.
-</div>
-<div class="pub-meta">
-<em>SSRN</em> · 2026
-</div>
-<div class="pub-links">
-<a href="https://dx.doi.org/10.2139/ssrn.6418058"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"></path><path d="M9 9h1M9 13h6M9 17h6"></path></svg>paper</a><button class="pub-cite" type="button" data-apa="Kuchakov, R., Serebrennikov, D., Bobrikov, D., Knorre, A., &amp; Skougarevskiy, D. (2026). Russian Crime Victimization Survey: Pooled Cross-Sections and a Longitudinal Panel, 2018–2024. SSRN. https://dx.doi.org/10.2139/ssrn.6418058" aria-label="Copy the APA citation for this item"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>cite</button>
-</div>
-</div>
-<div class="pub-thumb">
-<img src="assets/figures/pubs/rcvs-pooled.png" alt="Victimization rates in Russia for 2018, 2021 and 2024, comparing survey estimates against police-recorded data for all victims and for victims with physical or property damage">
-</div>
-</div>
+<section id="book-chapters" class="level2">
+<h2 class="anchored" data-anchor-id="book-chapters">Book chapters</h2>
+<div id="listing-chapters" class="quarto-listing quarto-listing-container-custom">
 <div class="pub-entry has-thumb">
 <div class="pub-body">
 <div class="pub-title">
@@ -663,10 +664,10 @@ What Is a Victim? Conceptualizing Victimization in Surveys
 Kuchakov, R., <strong>Serebrennikov, D.</strong>
 </div>
 <div class="pub-meta">
-<em>SocArXiv</em> · 2026 · in Russian
+<em>In Y. Gilinskiy &amp; K. Kharabet (Eds.), Crime and Deviance Research in Contemporary Russia</em> · pp.&nbsp;249–386 · 2026 · Aleteya · in Russian
 </div>
 <div class="pub-links">
-<a href="https://osf.io/preprints/socarxiv/k8yz7"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"></path><path d="M9 9h1M9 13h6M9 17h6"></path></svg>preprint</a><button class="pub-cite" type="button" data-apa="Kuchakov, R., &amp; Serebrennikov, D. (2026). What Is a Victim? Conceptualizing Victimization in Surveys. SocArXiv. https://osf.io/preprints/socarxiv/k8yz7" aria-label="Copy the APA citation for this item"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>cite</button>
+<a href="https://osf.io/preprints/socarxiv/k8yz7"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"></path><path d="M9 9h1M9 13h6M9 17h6"></path></svg>preprint</a><button class="pub-cite" type="button" data-apa="Kuchakov, R., &amp; Serebrennikov, D. (2026). What Is a Victim? Conceptualizing Victimization in Surveys. In Y. Gilinskiy &amp; K. Kharabet (Eds.), Crime and Deviance Research in Contemporary Russia, pp. 249–386. Aleteya. https://osf.io/preprints/socarxiv/k8yz7" aria-label="Copy the APA citation for this item"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>cite</button>
 </div>
 </div>
 <div class="pub-thumb">
@@ -678,20 +679,21 @@ Kuchakov, R., <strong>Serebrennikov, D.</strong>
 </section>
 <section id="selected-policy-reports" class="level2">
 <h2 class="anchored" data-anchor-id="selected-policy-reports">Selected policy reports</h2>
+<p>Between 2023 and 2026, I edited about 20 policy papers at Kazakhstan Sociology Lab and the Maqsut Narikbayev Institute for Networking and Development (MIND). Our report on eOtinish, written with N. Yergalieva, A. Nurgazin and S. Kalkanbay, examined how citizens communicate with government agencies in Kazakhstan. Following our recommendations, eOtinish changed its user interface and the steps people follow when using the service.</p>
 <div id="listing-reports" class="quarto-listing quarto-listing-container-custom">
 <div class="pub-entry">
 <div class="pub-body">
 <div class="pub-title">
-Functional Communication in the Unified Kazakhstan Complaint Service: Text Analysis
+Functional Communications in the Unified Kazakhstan Complaint Service: Computational Text Analysis
 </div>
 <div class="pub-authors">
 <strong>Serebrennikov, D.</strong>, Yergalieva, N., Nurgazin, A., Kalkanbay, S.
 </div>
 <div class="pub-meta">
-<em>MIND Analytical Reports, Maqsut Narikbayev University</em> · 2026
+<em>MIND Analytical Reports, Maqsut Narikbayev University</em> · 2026 · in Russian
 </div>
 <div class="pub-links">
-<button class="pub-cite" type="button" data-apa="Serebrennikov, D., Yergalieva, N., Nurgazin, A., &amp; Kalkanbay, S. (2026). Functional Communication in the Unified Kazakhstan Complaint Service: Text Analysis. MIND Analytical Reports, Maqsut Narikbayev University." aria-label="Copy the APA citation for this item">
+<button class="pub-cite" type="button" data-apa="Serebrennikov, D., Yergalieva, N., Nurgazin, A., &amp; Kalkanbay, S. (2026). Functional Communications in the Unified Kazakhstan Complaint Service: Computational Text Analysis. MIND Analytical Reports, Maqsut Narikbayev University." aria-label="Copy the APA citation for this item">
 <svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
 </svg>
@@ -818,21 +820,22 @@ Crime and Victimization in Russia, 2018–2021: Results of the Second Wave of th
 </section>
 <section id="datasets" class="level2">
 <h2 class="anchored" data-anchor-id="datasets">Datasets</h2>
-<p>I managed wave 2 of the Russian Crime Victimization Survey end to end — questionnaire design, RDD sampling and stratification, CATI fieldwork, data curation — and served on the team for wave 3. It remains the only <em>repeated</em> nationwide victimization survey in Russia. Besides, the two Kazakhstani datasets are deposited on <a href="https://researchdata.kz">researchdata.kz</a>, a data hub for social scientists working on the country, launched through Kazakhstan Sociology Lab in June 2026.</p>
+<p>I managed wave 2 of the Russian Crime Victimization Survey end to end — questionnaire design, RDD sampling and stratification, CATI fieldwork, data curation — and served on the team for wave 3. It remains the only <em>repeated</em> nationwide victimization survey in Russia.</p>
+<p>I co-founded <a href="https://researchdata.kz">researchdata.kz</a>, which Kazakhstan Sociology Lab launched in June 2026. I prepared two datasets for the platform and co-created two others. Two of these are listed below.</p>
 <div id="listing-datasets" class="quarto-listing quarto-listing-container-custom">
 <div class="pub-entry">
 <div class="pub-body">
 <div class="pub-title">
-Russian Crime Victimization Survey: Pooled Cross-Sections and a Longitudinal Panel, 2018–2024
+Russian Crime Victimization Survey: Pooled Cross-Sections 2018, 2021, 2024, and Panel 2021–2024
 </div>
 <div class="pub-authors">
-Kuchakov, R., <strong>Serebrennikov, D.</strong>, Bobrikov, D., Knorre, A., Skougarevskiy, D.
+Kuchakov, R., <strong>Serebrennikov, D.</strong>, Bobrikov, D., Knorre, A., Skougarevskiy, D., Titaev, K.
 </div>
 <div class="pub-meta">
-<em>Institute for the Rule of Law, European University at Saint Petersburg</em> · 42,572 respondents across three waves, with a 3,456-person panel · 2026
+<em>Harvard Dataverse</em> · 42,572 respondents across three waves, with a 3,456-person panel · 2026
 </div>
 <div class="pub-links">
-<a href="https://dx.doi.org/10.2139/ssrn.6418058"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"></ellipse><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"></path><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"></path></svg>data</a><button class="pub-cite" type="button" data-apa="Kuchakov, R., Serebrennikov, D., Bobrikov, D., Knorre, A., &amp; Skougarevskiy, D. (2026). Russian Crime Victimization Survey: Pooled Cross-Sections and a Longitudinal Panel, 2018–2024. Institute for the Rule of Law, European University at Saint Petersburg, 42,572 respondents across three waves, with a 3,456-person panel. https://dx.doi.org/10.2139/ssrn.6418058" aria-label="Copy the APA citation for this item"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>cite</button>
+<a href="https://doi.org/10.7910/DVN/ISMDV5"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"></ellipse><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"></path><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"></path></svg>data</a><button class="pub-cite" type="button" data-apa="Kuchakov, R., Serebrennikov, D., Bobrikov, D., Knorre, A., Skougarevskiy, D., &amp; Titaev, K. (2026). Russian Crime Victimization Survey: Pooled Cross-Sections 2018, 2021, 2024, and Panel 2021–2024. Harvard Dataverse, 42,572 respondents across three waves, with a 3,456-person panel. https://doi.org/10.7910/DVN/ISMDV5" aria-label="Copy the APA citation for this item"><svg width="12" height="12" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>cite</button>
 </div>
 </div>
 </div>
@@ -996,11 +999,30 @@ document.addEventListener("click", function (event) {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/serebrennikov-dmtr\.github\.io");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1014,10 +1036,72 @@ document.addEventListener("click", function (event) {
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
             // default icon
             link.classList.add("external");
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1031,6 +1115,7 @@ document.addEventListener("click", function (event) {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1193,44 +1278,54 @@ document.addEventListener("click", function (event) {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1328,6 +1423,9 @@ document.addEventListener("click", function (event) {
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
