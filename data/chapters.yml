@@ -1,0 +1,13 @@
+- title: "What Is a Victim? Conceptualizing Victimization in Surveys"
+  authors: "Kuchakov, R., Serebrennikov, D."
+  year: "2026"
+  venue: "In Y. Gilinskiy & K. Kharabet (Eds.), Crime and Deviance Research in Contemporary Russia"
+  detail: "pp. 249–386"
+  publisher: "Aleteya"
+  note: "in Russian"
+  thumbnail: assets/figures/pubs/what-is-a-victim.png
+  thumbnailAlt: "Two-by-two typology crossing self-identification as a victim with social recognition as one, yielding acknowledged, ascribed, rejected and non-victim categories"
+  links:
+    - label: preprint
+      icon: paper
+      href: "https://osf.io/preprints/socarxiv/k8yz7"

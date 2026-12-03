@@ -1,12 +1,12 @@
-- title: "Russian Crime Victimization Survey: Pooled Cross-Sections and a Longitudinal Panel, 2018–2024"
-  authors: "Kuchakov, R., Serebrennikov, D., Bobrikov, D., Knorre, A., Skougarevskiy, D."
+- title: "Russian Crime Victimization Survey: Pooled Cross-Sections 2018, 2021, 2024, and Panel 2021–2024"
+  authors: "Kuchakov, R., Serebrennikov, D., Bobrikov, D., Knorre, A., Skougarevskiy, D., Titaev, K."
   year: "2026"
-  venue: "Institute for the Rule of Law, European University at Saint Petersburg"
+  venue: "Harvard Dataverse"
   detail: "42,572 respondents across three waves, with a 3,456-person panel"
   links:
     - label: data
       icon: data
-      href: "https://dx.doi.org/10.2139/ssrn.6418058"
+      href: "https://doi.org/10.7910/DVN/ISMDV5"
 
 - title: "Spatial Data on Socio-Economic Characteristics in Almaty"
   authors: "Serebrennikov, D."

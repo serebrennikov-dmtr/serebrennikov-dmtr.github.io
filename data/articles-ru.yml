@@ -1,8 +1,31 @@
 - title: "Cognitive Sociology: Revisiting the Role of Cognition in Sociological Explanation"
   authors: "Serebrennikov, D., Varshaver, E."
-  year: "forthcoming 2026"
+  year: "2026"
   venue: "Sociology of Power"
+  detail: "38(3), 11–82"
   note: "in Russian"
+
+- title: "Victimization in Russia. Long-Term Crime Trends"
+  authors: "Serebrennikov, D., Kuchakov, R., Bobrikov, D., Bondarkov, S., Bocharov, T., Gegelman, A., Dzmitryieva, A., Knorre, A., Kudryavtsev, V., Ledenev, V., Osmanov, T., Skougarevskiy, D., Khodzhaeva, E."
+  year: "2026"
+  venue: "Journal of Economic Sociology"
+  detail: "27(4), 12–54"
+  note: "in Russian"
+  links:
+    - label: paper
+      icon: paper
+      href: "https://doi.org/10.17323/1726-3247-2026-4-12-54"
+
+- title: "Victimization in Russia. Survey Methodology"
+  authors: "Kuchakov, R., Serebrennikov, D., Bobrikov, D., Bondarkov, S., Bocharov, T., Gegelman, A., Dzmitryieva, A., Knorre, A., Kudryavtsev, V., Ledenev, V., Osmanov, T., Skougarevskiy, D., Khodzhaeva, E."
+  year: "2026"
+  venue: "Sociology: Methodology, Methods, Mathematical Modeling"
+  detail: "35(3), 110–219"
+  note: "in Russian"
+  links:
+    - label: paper
+      icon: paper
+      href: "https://doi.org/10.19181/4m.2026.35.3.4"
 
 - title: "Where the Hard Road Leads: Criminal Prosecution Experience and the Trajectory of Subsequent Victimization"
   authors: "Redkina, L., Lavrentieva, O., Kokourova, A., Moroshkina, O., Bobrikov, D., Serebrennikov, D."
@@ -38,7 +61,7 @@
   authors: "Serebrennikov, D."
   year: "2023"
   venue: "Monitoring of Public Opinion"
-  detail: "3"
+  detail: "3, 104–129"
   note: "in Russian"
   links:
     - label: paper

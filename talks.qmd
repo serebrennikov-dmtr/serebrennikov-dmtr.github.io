@@ -10,11 +10,12 @@ toc-title: "Talks & Events"
 
 | Date | Event | Paper | Location |
 |---|---|---|---|
+| Oct 2026 | Reimagining Governance: Power, Policy, and the Public Good in a Fractured World | How Can We Do Silicon Sampling? Measuring and Reducing Machine Bias with Open-Ended Elicitation | Graduate School of Public Policy, Nazarbayev University, Astana, Kazakhstan |
 | Jul 2026 | Summer School of the Institute for the Rule of Law 2026 | Silicon Sampling: Everything You (Didn't) Want to Know but Were Afraid to Ask; New Respondents, New Design | — |
 | Jun 2025 | ESCAS | What's Sauce for the Goose is Sauce for the Gander? Near-repeat Victimization Across Different Urban Morphologies: Evidence from Almaty | Tashkent |
 | Sep 2024 | DKU International Conference, Central Asia's Transformations | What Kind of Reasons Do People Call the Police? A Study of 200,000 Emergency Calls in a Central Asian Country | Almaty |
 | Sep 2024 | Eurocrim 2024, 24th Annual Conference of the European Society of Criminology | Near Repeat Victimization Theory in a Post-Soviet City: Insights from Theft and Violent Crime Patterns in Almaty, Kazakhstan | Bucharest, Romania |
-| 2024 | Vectors | Classifying the Safe: Surveillance Cameras as Artifacts of Shared Schemas among District Officials | Moscow School of Social and Economic Sciences *(online)* |
+| Apr 2024 | Vectors | Classifying the Safe: Surveillance Cameras as Artifacts of Shared Schemas among District Officials | Moscow School of Social and Economic Sciences *(online)* |
 | Jul 2024 | 8th Global Meeting on Law & Society | Big Data Surveillance à la Russe: Interpreting Changes in the Moscow Investigation Process after Digitalisation | Denver, USA |
 | Jul 2022 | 7th Global Meeting on Law & Society | Fear of Crime in Russia: Evidence from the RCVS 2021 | Lisbon *(online)* |
 | Apr 2022 | Workshop: Algorithmic Governance and Cultures of Policing | Shift or Assimilation? Changes in Daily Moscow Law Enforcement Practices after Digitalization | Oslo Metropolitan University *(online)* |

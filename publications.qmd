@@ -12,8 +12,8 @@ listing:
   - id: articles-ru
     contents: data/articles-ru.yml
     template: ejs/publication.ejs
-  - id: preprints
-    contents: data/preprints.yml
+  - id: chapters
+    contents: data/chapters.yml
     template: ejs/publication.ejs
   - id: reports
     contents: data/reports.yml
@@ -33,19 +33,23 @@ listing:
 ::: {#articles-ru}
 :::
 
-## Preprints
+## Book chapters
 
-::: {#preprints}
+::: {#chapters}
 :::
 
 ## Selected policy reports
+
+Between 2023 and 2026, I edited about 20 policy papers at Kazakhstan Sociology Lab and the Maqsut Narikbayev Institute for Networking and Development (MIND). Our report on eOtinish, written with N. Yergalieva, A. Nurgazin and S. Kalkanbay, examined how citizens communicate with government agencies in Kazakhstan. Following our recommendations, eOtinish changed its user interface and the steps people follow when using the service.
 
 ::: {#reports}
 :::
 
 ## Datasets
 
-I managed wave 2 of the Russian Crime Victimization Survey end to end — questionnaire design, RDD sampling and stratification, CATI fieldwork, data curation — and served on the team for wave 3. It remains the only *repeated* nationwide victimization survey in Russia. Besides, the two Kazakhstani datasets are deposited on [researchdata.kz](https://researchdata.kz), a data hub for social scientists working on the country, launched through Kazakhstan Sociology Lab in June 2026.
+I managed wave 2 of the Russian Crime Victimization Survey end to end — questionnaire design, RDD sampling and stratification, CATI fieldwork, data curation — and served on the team for wave 3. It remains the only *repeated* nationwide victimization survey in Russia.
+
+I co-founded [researchdata.kz](https://researchdata.kz), which Kazakhstan Sociology Lab launched in June 2026. I prepared two datasets for the platform and co-created two others. Two of these are listed below.
 
 ::: {#datasets}
 :::
